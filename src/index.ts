@@ -1,0 +1,8 @@
+export {processFile} from './engine.js'
+export type {EngineOptions} from './engine.js'
+export {planRepairs} from './planner.js'
+export {createProcessor, MdxParseError, parseMdx} from './processor.js'
+export {applyEdits} from './patch.js'
+export {recoverLocalEdit} from './recovery.js'
+export {atomicWrite, collectFiles, isContained, readSource} from './files.js'
+export type {Edit, Issue, PlanContext, RepairResult} from './types.js'
